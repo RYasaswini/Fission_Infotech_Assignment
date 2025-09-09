@@ -1,6 +1,6 @@
 # Leo9Studio Clone – Navbar & Hero Section
 
-This project is a **frontend assignment** where I recreated the **Navbar + Hero section** of [leo9studio.com](https://leo9studio.com/).  
+This project is a **frontend assignment** where I recreated the **Navbar + Hero section** of [leo9studio.com](https://fission-infotech-assignment-sigma.vercel.app/).  
 The build is responsive, animated, and deployed live for easy review.
 
 ---
